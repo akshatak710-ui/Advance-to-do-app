@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>✨ Advanced To-Do App</h1>
+
+    <button id="darkBtn">🌙 Toggle Dark Mode</button>
+
+    <div class="input-section">
+      <input id="todoInput" placeholder="Enter task..." />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <input id="search" placeholder="Search tasks..." />
+
+    <div class="filters">
+      <button onclick="setFilter('all')">All</button>
+      <button onclick="setFilter('completed')">Completed</button>
+      <button onclick="setFilter('pending')">Pending</button>
+    </div>
+
+    <div id="todoList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
